@@ -1,0 +1,1 @@
+Health Measure resource: [https://ucoach-internal-data-service.herokuapp.com/ws/healthmeasure?wsdl](https://ucoach-internal-data-service.herokuapp.com/ws/healthmeasure?wsdl)
