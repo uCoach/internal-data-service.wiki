@@ -1,0 +1,1 @@
+Goal resource: [https://ucoach-internal-data-service.herokuapp.com/ws/goal?wsdl](https://ucoach-internal-data-service.herokuapp.com/ws/goal?wsdl)
