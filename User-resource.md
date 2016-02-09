@@ -1,0 +1,1 @@
+User resource: [https://ucoach-internal-data-service.herokuapp.com/ws/user?wsdl](https://ucoach-internal-data-service.herokuapp.com/ws/user?wsdl)
