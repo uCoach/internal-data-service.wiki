@@ -1,0 +1,1 @@
+Google tokens resource: [https://ucoach-internal-data-service.herokuapp.com/ws/google-tokens?wsdl](https://ucoach-internal-data-service.herokuapp.com/ws/google-tokens?wsdl)
